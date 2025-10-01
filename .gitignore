@@ -1,0 +1,7 @@
+venv/               # entorno virtual
+.env                # variables secretas
+__pycache__/        # caché de Python
+*.pyc               # archivos compilados
+staticfiles/        # archivos estáticos generados (Render los regenera)
+.DS_Store           # archivos de macOS (por si usás otro sistema)
+*.sqlite3           # base de datos local (Render usa PostgreSQL)
